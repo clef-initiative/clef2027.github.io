@@ -29,6 +29,9 @@ groups:
       - name: "Adrian Popescu"
         affiliation: "CEA LIST, France"
         image: "img/committees/adrian-popescu.jpg"
+      - name: "Florina Piroi"
+        affiliation: "TU Wien, CRDM, Austria"
+        image: "img/committees/florina-piroi.jpg"
   - title: "Proceedings Chairs"
     members:
       - name: "Mihai Gabriel Constantin"
