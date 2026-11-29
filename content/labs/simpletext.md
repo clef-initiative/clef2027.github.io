@@ -1,8 +1,8 @@
 ---
 title: "SimpleText"
-draft: true
+draft: false
 params:
-  subtitle: "Simplify scientific text (and nothing more)"
+  subtitle: "Simplify Scientific Text (and Nothing More)"
   url: https://simpletext-project.com/
 menu:
   main:
@@ -28,11 +28,11 @@ The SimpleText Lab features four different tasks:
   {{< accordion-item title="Controlled Creativity" >}}
   Identify and avoid hallucination.
   {{< /accordion-item >}}
-  {{< accordion-item title="SimpleText Revisited" >}}
-  Selected tasks by popular request.
+  {{< accordion-item title="Scientific Sycophancy" >}}
+  Sycophancy detection in scientific question-answering.
   {{< /accordion-item >}}
-  {{< accordion-item title="Classification of Scientific Articles by Research Area" >}}
-  Classification of scientific articles by research area.
+  {{< accordion-item title="SOTA-IR" >}}
+  Tracking the state of the art in information retrieval from text and tables.
   {{< /accordion-item >}}
 {{< /accordion >}}
 
@@ -41,7 +41,8 @@ The SimpleText Lab features four different tasks:
 - Liana Ermakova (University of Brest, France)
 - Hosein Azarbonyad (Elsevier, The Netherlands)
 - Jan Bakker (University of Amsterdam, The Netherlands)
-- Benjamin Vendeville (University of Brest, France)
-- Jaap Kamps (University of Amsterdam, The Netherlands)
+- Alaa El-Ebshihy (TU Wien, Vienna, Austria)
 - Gautam Kishore Shahi (University of Duisburg-Essen, Germany)
+- Jaap Kamps (University of Amsterdam, The Netherlands)
+
 

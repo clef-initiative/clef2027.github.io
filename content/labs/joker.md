@@ -1,8 +1,8 @@
 ---
 title: "JOKER"
-draft: true
+draft: false
 params:
-  subtitle: "Humor Detection, Search, and Translation"
+  subtitle: "Humor Generation, Translation, and Search"
   url: https://www.joker-project.com/
 menu:
   main:
@@ -11,7 +11,7 @@ menu:
     weight: 90
 ---
 
-The JOKER Lab aims to improve AI’s understanding and handling of humor and wordplay by creating reusable test collections and tasks for humor retrieval, translation, and generation across languages.
+The JOKER Lab aims to improve AI’s understanding and handling of humor and wordplay across languages by creating reusable test collections and tasks for humor generation, translation, and search.
 
 <!--more-->
 
@@ -20,25 +20,23 @@ The JOKER Lab aims to improve AI’s understanding and handling of humor and wor
 The JOKER Lab features four different tasks:
 
 {{< accordion  open_all="true" >}}
-  {{< accordion-item title="Humoraware Information Retrieval" >}}
-  Retrieve short humorous texts for a query.
-  {{< /accordion-item >}}
-  {{< accordion-item title="Pun Translation" >}}
-  Translate puns from English to French and Spanish.
-  {{< /accordion-item >}}
-  {{< accordion-item title="Onomastic Wordplay Translation" >}}
-  Translate onomastic wordplay from English to French and Spanish.
-  {{< /accordion-item >}}
   {{< accordion-item title="Humor Generation" >}}
-  Humor Generation: guided creativity.
+  Generate humorous text from a given context.
+  {{< /accordion-item >}}
+  {{< accordion-item title="Humor Translation" >}}
+  Translate puns and wordplay across linguistic and cultural boundaries.
+  {{< /accordion-item >}}
+  {{< accordion-item title="Humor Search" >}}
+  Retrieve short humorous texts from multilingual collections given a topical query.
   {{< /accordion-item >}}
 {{< /accordion >}}
 
 ## Organizers
 
 - Liana Ermakova (HCTI, University of Brest, France)
-- Tristan Miller (University of Manitoba, Canada)
 - Igor Kuzmin (Universitat Pompeu Fabra, Spain)
 - Poojan Vachharajani (Netaji Subhas University of Technology, India)
-- Anne-Gwenn Bosser (Bretagne INP, France)
+- Arjun Mukherjee (Indian Institute of Technology/BHU, India)
+- Jasvindar Singh (Indian Institute of Technology/BHU, India)
+- Sukomal Pal (Indian Institute of Technology/BHU, India)
 - Jaap Kamps (University of Amsterdam, The Netherlands)
