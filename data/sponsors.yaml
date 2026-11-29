@@ -25,7 +25,7 @@ sigir:
     logo: "img/sponsors/logo-ACM.png"
     url: "https://www.acm.org/"
   - name: "SIGIR"
-    logo: "img/sponsors/logo-SIGIR.png"
+    logo: "img/sponsors/logo-SIGIR.svg"
     url: "https://sigir.org/"
 
 sponsors:
