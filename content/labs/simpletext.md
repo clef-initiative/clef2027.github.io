@@ -42,6 +42,7 @@ The SimpleText Lab features four different tasks:
 - Hosein Azarbonyad (Elsevier, The Netherlands)
 - Jan Bakker (University of Amsterdam, The Netherlands)
 - Alaa El-Ebshihy (TU Wien, Vienna, Austria)
-- Jaap Kamps (University of Amsterdam, The Netherlands)
 - Gautam Kishore Shahi (University of Duisburg-Essen, Germany)
+- Jaap Kamps (University of Amsterdam, The Netherlands)
+
 
