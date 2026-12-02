@@ -469,6 +469,7 @@ groups:
 ```
 
 Groups and members appear in the order listed. Groups with no members are hidden.
+Members awaiting a role can be kept in a top-level `unassigned` list using the same member fields; this list is not displayed on the site.
 Each populated group needs a title, and each member needs a name and affiliation.
 The `image` field is optional; when supplied, it must point to an existing raster image under `assets/`.
 Missing required fields or invalid image paths stop the build with an error identifying the entry.
