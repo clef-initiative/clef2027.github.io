@@ -56,16 +56,14 @@ groups:
       - name: "Georgios Peikos"
         affiliation: "University of Milano-Bicocca, Italy"
         image: "img/committees/georgios-peikos.jpg"
+      - name: "Bhawna Piryani"
+        affiliation: "University of Innsbruck, Austria"
+        image: "img/committees/bhawna-piryani.jpg"
+      - name: "Marco Braga"
+        affiliation: "University of Milano-Bicocca, Italy"
+        image: "img/committees/marco-braga.jpg"
   - title: "Website Chair"
     members:
       - name: "Cristian Stanciu"
         affiliation: "Politehnica Bucharest, Romania"
         image: "img/committees/cristian-stanciu.jpg"
-
-unassigned:
-  - name: "Bhawna Piryani"
-    affiliation: "University of Innsbruck, Austria"
-    image: "img/committees/bhawna-piryani.jpg"
-  - name: "Marco Braga"
-    affiliation: "University of Milano-Bicocca, Italy"
-    image: "img/committees/marco-braga.jpg"
