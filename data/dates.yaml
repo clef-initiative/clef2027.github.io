@@ -34,13 +34,13 @@ lab-organizer:
   - name: "CEUR-WS Working Notes preview for checking by authors and lab organisers"
     date: "2027-07"
   - name: "Labs at CLEF 2027 in Bucharest, Romania"
-    date: "2027-09-14"
-    end_date: "2027-09-17"
+    date: "2027-09-07"
+    end_date: "2027-09-10"
     timezone: "Europe/Bucharest"
 conference:
   timezone: "Europe/Bucharest"
   dates:
   - name: "CLEF 2027 begins"
-    date: "2027-09-14"
+    date: "2027-09-07"
   - name: "CLEF 2027 ends"
-    date: "2027-09-17"
+    date: "2027-09-10"
