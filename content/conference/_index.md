@@ -18,4 +18,4 @@ The CLEF Initiative (Conference and Labs of the Evaluation Forum) is structured 
 The CLEF Initiative promotes research, innovation, and development of information access systems with an emphasis on multilingual and multimodal information with various levels of structure.
 ## CLEF 2027 in Bucharest
 
-The conference will take place on **September 14–17, 2027**, in **Bucharest, Romania**. Venue, program, registration, and travel details will be announced here.
+The conference will take place on **September 7–10, 2027**, in **Bucharest, Romania**. Venue, program, registration, and travel details will be announced here.

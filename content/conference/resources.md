@@ -10,7 +10,7 @@ menu:
     weight: 90
 ---
 
-Use these resources when preparing slides, lab pages, and other materials for CLEF 2027, taking place on **14–17 September 2027 in Bucharest, Romania**.
+Use these resources when preparing slides, lab pages, and other materials for CLEF 2027, taking place on **7–10 September 2027 in Bucharest, Romania**.
 
 ## Logo
 

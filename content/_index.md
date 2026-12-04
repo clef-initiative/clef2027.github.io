@@ -1,6 +1,6 @@
 ---
 title: "CLEF 2027"
-description: "CLEF 2027: Conference and Labs of the Evaluation Forum, September 14–17, 2027, Bucharest, Romania."
+description: "CLEF 2027: Conference and Labs of the Evaluation Forum, September 7–10, 2027, Bucharest, Romania."
 draft: false
 ---
 
@@ -8,7 +8,7 @@ draft: false
 
 The Conference and Labs of the Evaluation Forum (CLEF) brings together researchers, developers, and students interested in information access evaluation and establishing evaluation infrastructures.
 
-CLEF 2027 will take place in **Bucharest, Romania, on September 14–17, 2027**.
+CLEF 2027 will take place in **Bucharest, Romania, on September 7–10, 2027**.
 
 The conference combines scientific presentations with evaluation labs focused on information access systems, multilingual and multimodal data, and evaluation methodologies.
 

@@ -1,6 +1,6 @@
 # CLEF 2027
 
-Website for the Conference and Labs of the Evaluation Forum, held on 14–17 September 2027 in Bucharest, Romania.
+Website for the Conference and Labs of the Evaluation Forum, held on 7–10 September 2027 in Bucharest, Romania.
 
 ## Development
 
