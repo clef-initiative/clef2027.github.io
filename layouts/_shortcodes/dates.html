@@ -1,6 +1,7 @@
 {{/* Local extension of the theme's dates shortcode. Dates use YYYY-MM-DD or YYYY-MM; end_date is inclusive. */}}
 {{ $key := .Get "key" | default "all" }}
 {{ $past := .Get "past" | default "strike" }}
+{{ $hideAoE := eq (.Get "hide_aoe") "true" }}
 {{ $gray := site.Params.gray | default "stone" }}
 {{ $entries := slice }}
 {{ range $groupKey, $group := site.Data.dates }}
@@ -57,7 +58,7 @@
         {{ if $zone }}{{ $timestampFormat = "2006-01-02T15:04:05Z07:00" }}{{ end }}
         <tr data-start="{{ $startTime.Format $timestampFormat }}" data-until="{{ $until.Format $timestampFormat }}" data-period="{{ or $startMonth $endMonth (ne $start $end) }}" class="hover:bg-{{ $gray }}-100 dark:hover:bg-{{ $gray }}-700">
           <td class="p-2"><span class="event-name">{{ .name }}</span></td>
-          <td class="p-2 whitespace-nowrap"><span class="event-date"><time datetime="{{ $start }}">{{ $label }}</time>{{ if in (slice "AoE" "Anywhere on Earth (AoE)") .timezone }} (AoE){{ end }}</span></td>
+          <td class="p-2 whitespace-nowrap"><span class="event-date"><time datetime="{{ $start }}">{{ $label }}</time>{{ if and (not $hideAoE) (in (slice "AoE" "Anywhere on Earth (AoE)") .timezone) }} (AoE){{ end }}</span></td>
           <td class="p-2 whitespace-nowrap"><span class="event-status" aria-live="polite">—</span></td>
         </tr>
       {{ end }}
