@@ -10,7 +10,7 @@ params:
   dates: "September 14-17, 2027"
   location: "Bucharest, Romania"
   registration:
-    lab: "" # Leave empty to hide on page
+    lab: "https://clef-labs-registration.dipintra.it" # Leave empty to hide on page
     conference: "" # Leave empty to hide on page
   year: 2027
   email: "clef2027@aimultimedialab.ro"
